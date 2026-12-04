@@ -36,7 +36,7 @@ Week | Date       | Chapter | Lecture | Exercise
  5   | 13.11.2026 | 2   | Finishing chapter 2 | Ex. 2.h-i
  6   | 20.11.2026 | 3   | Sec. 3.1 | Ex. 3.a 
  7   | 27.11.2026 | 3   | Sec. 3.2 and 3.3 without proof | 3.b 
- 8   | 04.12.2026 | 3   |   | 
+ 8   | 04.12.2026 | 3   | Finish ch. 3, except proof of rec. thm. | 3.c 
  9   | 11.12.2026 | TBA |   | 
 10   | 18.12.2026 | TBA |   | 
 11   | 08.01.2027 | -   | _Canceled_ 
