@@ -38,7 +38,7 @@ Week | Date       | Chapter | Lecture | Exercise
  7   | 27.11.2026 | 3   | Sec. 3.2 and 3.3 without proof | Ex. 3.b 
  8   | 04.12.2026 | 3   | Finish ch. 3, except proof of rec. thm. | Ex. 3.c 
  9   | 11.12.2026 | 3-4 | Proof of rec. thm. and section 4.1 until thm. 4.3 | Ex. 4.a, optional 4.b-c
-10   | 18.12.2026 | 4   | Finishing sec. 4.2 | Ex. 4 d-f (and 4.b-c if not done already)
+10   | 18.12.2026 | 4   | Finishing sec. 4.2 | Ex. 4 d-f (and 4.b-c if not done already), and example exam
 11   | 08.01.2027 | -   | _Canceled_ 
 12   | 15.01.2027 | TBA |   | 
 13   | 22.01.2027 | TBA |   | 
@@ -48,4 +48,6 @@ Week | Date       | Chapter | Lecture | Exercise
     
 # Assessment
 
-There will be a written exam in the last session, which determines your final grade. An example exam will be provided here in due course.
+There will be a written exam in the last session, which determines your final grade. 
+
+You can find an example exam here: [`example-exam.pdf`](example-exam.pdf).
